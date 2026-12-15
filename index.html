@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Menu - Warung Nusantara</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="menu">
+<header><h1>🍲 Warung Nusantara</h1><nav><a href="index.html" class="aktif">Menu</a><a href="keranjang.html">Keranjang <span id="badge" class="badge">0</span></a><a href="riwayat.html">Riwayat</a></nav></header>
+<main>
+<section class="hero"><h2>Cita rasa tradisional, dipesan dalam hitungan detik</h2><p>Pilih menu favoritmu, masukkan ke keranjang, lalu checkout.</p></section>
+<section aria-label="Cari dan filter menu" class="bar">
+<input type="search" id="cari" placeholder="Cari menu (jQuery live search)...">
+<div id="filter"><button class="aktif" data-kat="Semua">Semua</button><button data-kat="Makanan">Makanan</button><button data-kat="Minuman">Minuman</button><button data-kat="Camilan">Camilan</button></div>
+</section>
+<section id="daftar" class="grid" aria-live="polite"></section>
+<p id="kosong" hidden>Menu tidak ditemukan.</p>
+</main>
+<footer><p>&copy; 2026 Warung Nusantara - UAS Pemrograman Web 1 (Absen 23)</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script><script src="script.js"></script></body></html>

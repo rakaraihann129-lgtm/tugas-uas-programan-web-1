@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Keranjang - Warung Nusantara</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="keranjang">
+<header><h1>🍲 Warung Nusantara</h1><nav><a href="index.html">Menu</a><a href="keranjang.html" class="aktif">Keranjang <span id="badge" class="badge">0</span></a><a href="riwayat.html">Riwayat</a></nav></header>
+<main class="dua">
+<section><h2>Keranjang Pesanan</h2><div id="isi"></div>
+<div class="promo"><input type="text" id="kode" placeholder="Kode promo (coba: KEDAI10)"><button id="pakai">Pakai</button></div><p id="infoPromo" class="info"></p>
+<dl class="ringkas"><dt>Subtotal</dt><dd id="sub">Rp 0</dd><dt>Diskon</dt><dd id="dis">Rp 0</dd><dt>Pajak 10%</dt><dd id="pjk">Rp 0</dd><dt class="tot">Total</dt><dd id="tot" class="tot">Rp 0</dd></dl></section>
+<section><h2>Data Pemesan</h2>
+<form id="form" novalidate>
+<label>Nama<input type="text" id="nama" placeholder="Nama lengkap"></label><small class="err" id="eNama"></small>
+<label>No. HP<input type="tel" id="hp" placeholder="08xxxxxxxxxx"></label><small class="err" id="eHp"></small>
+<label>Tipe Pesanan<select id="tipe"><option value="">-- Pilih --</option><option>Makan di Tempat</option><option>Bawa Pulang</option></select></label><small class="err" id="eTipe"></small>
+<label id="wMeja" hidden>Nomor Meja (1-20)<input type="number" id="meja" min="1" max="20"></label><small class="err" id="eMeja"></small>
+<label>Catatan<textarea id="catatan" rows="2" placeholder="Contoh: tidak pedas"></textarea></label>
+<button type="submit" class="utama">Pesan Sekarang</button>
+</form></section>
+</main>
+<footer><p>&copy; 2026 Warung Nusantara - UAS Pemrograman Web 1 (Absen 23)</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script><script src="script.js"></script></body></html>
